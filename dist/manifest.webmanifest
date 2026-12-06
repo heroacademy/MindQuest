@@ -1,0 +1,16 @@
+{
+  "name": "Hero Academy MindQuest",
+  "short_name": "MindQuest",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F5EC",
+  "theme_color": "#14353B",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
